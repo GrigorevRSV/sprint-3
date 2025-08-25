@@ -1,0 +1,47 @@
+.lead {
+  padding: 48px 24px 72px;       /* «воздух» вокруг блока */
+}
+
+.lead__container {
+  max-width: 984px;              /* рабочая ширина контента внутри */
+  margin: 0 auto;                /* центрируем */
+  box-sizing: border-box;
+}
+
+.lead__title {
+  margin: 16px 16px 12px;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 96px;
+  font-weight: 900;
+  color: #fff;
+  text-align: center;
+  line-height: 1.05;
+}
+
+.lead__subtitle {
+  margin: 0 16px 50px;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  color: #fff;
+  opacity: 0.85;
+  text-align: center;
+  line-height: 1.4;
+  font-size: clamp(14px, 2.2vw, 20px);
+}
+
+.photo {
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+.photo__item {
+  margin: 0;              /* убираем дефолтные отступы figure */
+}
+
+.photo__caption {
+  margin-top: 8px;
+  font-size: 10px;
+  color: #fff;
+  letter-spacing: 1.5px;
+}
